@@ -1,0 +1,12 @@
+* text=auto
+*.vb      text eol=crlf
+*.sln     text eol=crlf
+*.vbproj  text eol=crlf
+*.resx    text eol=crlf
+*.config  text eol=crlf
+*.myapp   text eol=crlf
+*.settings text eol=crlf
+*.txt     text eol=crlf
+*.ps1     text eol=crlf
+*.png     binary
+*.jpg     binary

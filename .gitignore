@@ -1,0 +1,10 @@
+# Visual Studio build output and per-user state
+bin/
+obj/
+.vs/
+*.suo
+*.user
+*.userprefs
+
+# Runtime data written by WeatherFileIO
+weather.txt
