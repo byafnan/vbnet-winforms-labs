@@ -1,0 +1,9 @@
+Mamat		1500.00
+Surien		2500.00
+Aneal		1260.00
+Sheikh		1500.00
+Ammar		2500.00
+Hadi		1260.00
+Radziah		1500.00
+Aini		2500.00
+Adila		1260.00
